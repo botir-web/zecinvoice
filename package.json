@@ -1,0 +1,28 @@
+{
+  "name": "zecinvoice",
+  "version": "1.0.0",
+  "description": "Private Zcash payment requests with in-browser viewing-key verification",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "test": "node test/vectors.test.js && node test/sinsemilla.test.js && node test/pipeline.test.js",
+    "pretest": "node scripts/fetch-vectors.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@noble/ciphers": "^2.5.0",
+    "@noble/curves": "^2.5.1",
+    "@noble/hashes": "^2.5.1",
+    "@scure/base": "^2.5.1",
+    "qrcode": "^1.5.4"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.1",
+    "vite": "^8.4.4",
+    "vite-plugin-singlefile": "^2.3.4"
+  },
+  "type": "module"
+}

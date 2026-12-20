@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ZecInvoice — private Zcash payment requests</title>
+  <meta name="description" content="Create Zcash payment requests, share a link or QR, and verify shielded payments in your browser with a viewing key." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23F4B728'/><text x='16' y='23' font-size='20' font-family='Arial' font-weight='700' text-anchor='middle' fill='%23111'>Z</text></svg>" />
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#/"><span class="logo">Z</span>ZecInvoice</a>
+    <nav id="nav">
+      <a href="#/">Dashboard</a>
+      <a href="#/new" class="btn small primary">+ New request</a>
+      <a href="#/settings">Settings</a>
+    </nav>
+  </header>
+  <main id="app"></main>
+  <footer class="foot">
+    <span>🛡️ No server, no accounts: invoices live in your browser, payments are verified locally with your viewing key.</span>
+    <a href="https://github.com/botir-web/zecinvoice" id="repo-link" target="_blank" rel="noopener">Source</a>
+  </footer>
+  <div id="toast"></div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
