@@ -9,6 +9,7 @@
 | Name | Role | Contact |
 |------|------|---------|
 | Botirxoja Sayfikhujayev | Product, development | botirxojasayfikhujayev@gmail.com |
+| Ali Nurym | Teammate (Kazakhstan) | Telegram @Nemezidam |
 
 ## Description
 
